@@ -78,9 +78,9 @@ These historical vehicles may not represent modern cars. Cylinder groups differ 
 ## Repository and access
 Repository: [khalilalkhwolani/Auto-MPG-Analysis](https://github.com/khalilalkhwolani/Auto-MPG-Analysis).
 
-The repository is intended to be private at initial publication. The owner must grant the instructor access before using its link for assessment. GitHub account ownership does not establish academic authorship or individual team contributions.
+The repository is public, as requested by its owner, and can be viewed without an invitation. GitHub account ownership does not establish academic authorship or individual team contributions.
 
 ## Team contributions and submission status
 The supplied notebooks identify Juman Mohammed. They do not establish whether this is individual or group work, list other members, or document individual contributions. **The student/team must provide the actual membership and contribution statement before final submission.** No contributions or peer reviews have been invented.
 
-The organized files and numerical checks are complete. Instructor access, the presentation and practice, the course CLO mapping, the access-date confirmation, and the contribution statement remain pending. See `REVIEW_NOTES.md`. The course manual itself was not supplied, so full rubric compliance and a grade cannot be certified.
+The organized files and numerical checks are complete. The presentation and practice, the course CLO mapping, the access-date confirmation, and the contribution statement remain pending. See `REVIEW_NOTES.md`. The course manual itself was not supplied, so full rubric compliance and a grade cannot be certified.

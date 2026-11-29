@@ -21,7 +21,7 @@ Numerical outputs reproduce the supplied analysis. Figures were regenerated from
 ## Still required before final course submission
 - Confirm the dataset access date reported in the earlier discussion (29 November 2026).
 - Confirm individual/group status and document actual member contributions and any required peer review.
-- Verify instructor access to `https://github.com/khalilalkhwolani/Auto-MPG-Analysis`. Repository publication is being handled in the subsequent GitHub handoff; instructor access is not established by publishing a private repository.
+- Repository: `https://github.com/khalilalkhwolani/Auto-MPG-Analysis`. Public visibility was requested by the owner during the GitHub handoff; no invitation is required to view a public repository.
 - Prepare and practice the presentation. No PowerPoint or other presentation file was supplied.
 - Include the course CLO mapping using the actual course wording. No CLO text was supplied.
 - Check the actual course manual/rubric, including presentation duration. The notebook cites Lab 14 pp. 31–32 and Lab 15 pp. 33–34, but those pages were not supplied. Earlier statements about a ten-point rubric or timing are not independently verified.
