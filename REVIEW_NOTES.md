@@ -22,7 +22,7 @@ Numerical outputs reproduce the supplied analysis. Figures were regenerated from
 - Confirm the dataset access date reported in the earlier discussion (29 November 2026).
 - Confirm individual/group status and document actual member contributions and any required peer review.
 - Repository: `https://github.com/khalilalkhwolani/Auto-MPG-Analysis`. Public visibility was requested by the owner during the GitHub handoff; no invitation is required to view a public repository.
-- Prepare and practice the presentation. No PowerPoint or other presentation file was supplied.
+- Review and practice the completed 12-slide PowerPoint in `presentation/Auto-MPG-Presentation-Juman-Mohammed.pptx`. Confirm the required presentation duration with the instructor.
 - Include the course CLO mapping using the actual course wording. No CLO text was supplied.
 - Check the actual course manual/rubric, including presentation duration. The notebook cites Lab 14 pp. 31–32 and Lab 15 pp. 33–34, but those pages were not supplied. Earlier statements about a ten-point rubric or timing are not independently verified.
 - Have the student review and understand the English explanations and run the notebooks in the final environment.

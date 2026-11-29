@@ -6,7 +6,7 @@ Student named in the supplied notebooks: **Juman Mohammed (جومان محمد)*
 
 **398 vehicles · 3 visualizations · 12/12 evaluation checks passed**
 
-[Lab 14: Analysis](notebooks/Lab14.ipynb) · [Lab 15: Evaluation](notebooks/Lab15.ipynb) · [Review and remaining work](REVIEW_NOTES.md)
+[Lab 14: Analysis](notebooks/Lab14.ipynb) · [Lab 15: Evaluation](notebooks/Lab15.ipynb) · [Presentation](presentation/Auto-MPG-Presentation-Juman-Mohammed.pptx) · [Review and remaining work](REVIEW_NOTES.md)
 
 An exploratory study of historical vehicle fuel efficiency, with reproducible preparation steps, saved visualizations and an evaluation notebook.
 
@@ -83,4 +83,4 @@ The repository is public, as requested by its owner, and can be viewed without a
 ## Team contributions and submission status
 The supplied notebooks identify Juman Mohammed. They do not establish whether this is individual or group work, list other members, or document individual contributions. **The student/team must provide the actual membership and contribution statement before final submission.** No contributions or peer reviews have been invented.
 
-The organized files and numerical checks are complete. The presentation and practice, the course CLO mapping, the access-date confirmation, and the contribution statement remain pending. See `REVIEW_NOTES.md`. The course manual itself was not supplied, so full rubric compliance and a grade cannot be certified.
+The organized files, numerical checks and 12-slide presentation are complete. Presentation practice, the course CLO mapping, the access-date confirmation, and the contribution statement remain pending. See `REVIEW_NOTES.md`. The course manual itself was not supplied, so full rubric compliance and a grade cannot be certified.

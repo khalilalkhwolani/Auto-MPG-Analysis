@@ -9,6 +9,11 @@ __pycache__/
 .venv/
 venv/
 .pytest_cache/
+.deck-build/
+
+# Local presentation authoring files
+presentation/assets/
+presentation/*.mjs
 
 # Local configuration
 .env
